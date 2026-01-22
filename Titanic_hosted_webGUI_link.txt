@@ -1,0 +1,11 @@
+Name: Ogechukwu Alloh
+
+Matric Number: 23CG034037
+
+Machine Learning Algorithm Used:
+
+Model persistence method used (e.g., Joblib or Pickle):
+
+Live URL of the hosted application:
+
+GitHub repository link:
